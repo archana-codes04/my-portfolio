@@ -1,6 +1,6 @@
 # Archana — Student Portfolio
 
-**Live website:** https://YOUR-GITHUB-USERNAME.github.io/YOUR-REPOSITORY-NAME/
+**Live website:** https://archana-codes04.github.io/my-portfolio/
 
 A responsive one-page student portfolio built with semantic HTML, CSS Grid/Flexbox, and a small amount of JavaScript.
 
